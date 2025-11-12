@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>캡스톤 프로젝트 소개 - 홈</title>
+    <style>
+        /* 기본 스타일 */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #0056b3;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        /* 메뉴 스타일 */
+        .nav-menu a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        
+        /* API 섹션 스타일 */
+        .api-links {
+            margin-top: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #e9ecef;
+        }
+        .api-links h2 {
+            color: #343a40;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        .api-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        .api-links li {
+            margin-bottom: 5px;
+        }
+        .api-links code {
+            font-family: monospace;
+            background: #f8f9fa;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .api-links a {
+            color: #007bff;
+        }
+        .intro-section {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>캡스톤 프로젝트 소개</h1>
+        
+        <div class="nav-menu">
+            <a href="/subject">작품 주제</a> |
+            <a href="/rationale">실용적 근거</a> |
+            <a href="/features">핵심 기능</a> |
+            <a href="/environment">구현 환경</a> |
+            <a href="/team">팀 구성 및 역할</a>
+        </div>
+
+        <hr>
+        
+        <div class="intro-section">
+            <h2>프로젝트 개요 및 목표</h2>
+            <p>
+                환영합니다! 본 페이지는 **실시간 식당 좌석 확인 및 예약** 프로젝트의 개요를 소개하고, Flask를 이용해 구성한 웹 애플리케이션 및 RESTful API의 기능을 보여주기 위해 AWS 환경에 배포되었습니다.
+            </p>
+            <p>
+                상단 메뉴를 클릭하여 작품 주제, 핵심 기능, 구현 환경 등 자세한 정보를 확인하실 수 있습니다.
+            </p>
+        </div>
+        <div class="api-links">
+            <h2>API (Application Programming Interface)</h2>
+            <p>
+                본 Flask 애플리케이션은 프로젝트 정보를 JSON 형태로 제공하는 RESTful API를 함께 구성하고 있습니다.
+            </p>
+            <ul>
+                <li><a href="/api/subject"><code>/api/subject</code></a>: 작품 주제 상세 정보 (JSON)</li>
+                <li><a href="/api/rationale"><code>/api/rationale</code></a>: 실용적 근거 상세 정보 (JSON)</li>
+                <li><a href="/api/features"><code>/api/features</code></a>: 핵심 기능 목록 (JSON)</li>
+                <li><a href="/api/environment"><code>/api/environment</code></a>: 구현 환경/기술 스택 (JSON)</li>
+                <li><a href="/api/team"><code>/api/team</code></a>: 팀 구성 및 역할 목록 (JSON)</li>
+                <li><a href="/api/data"><code>/api/data</code></a>: 전체 프로젝트 데이터 (JSON)</li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+</html>

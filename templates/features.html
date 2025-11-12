@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ info.title }}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f9; }
+        .container { 
+            max-width: 800px; 
+            margin: auto; 
+            background: #fff; 
+            padding: 30px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+        }
+        /* 1. 가장 큰 제목 스타일 (핵심 기능) */
+        h1 { 
+            border-bottom: 2px solid #ccc; 
+            padding-bottom: 5px; 
+            color: #333; 
+            margin-bottom: 20px;
+        }
+        /* 2. 부제목 스타일 (주요 기능 목록) */
+        h2 { 
+            font-size: 1.5em; 
+            color: #0056b3; 
+            margin-top: 10px; 
+        }
+        /* 기능 목록 스타일 */
+        ul {
+            list-style: none; /* 기본 점 제거 */
+            padding: 0;
+            margin-top: 20px;
+        }
+        li {
+            background-color: #e6f7ff; /* 배경색으로 항목 강조 */
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border-left: 5px solid #007bff; /* 왼쪽 세로줄로 구분 */
+            font-size: 1.1em;
+        }
+        .back-link { display: block; margin-top: 30px; color: #007bff; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ info.title }}</h1>
+        
+        <h2>{{ info.header }}</h2>
+        
+        {% if info.items %}
+            <ul>
+            {% for item in info.items %}
+                <li>{{ item }}</li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <p>등록된 핵심 기능 목록이 없습니다.</p>
+        {% endif %}
+
+        <a href="/" class="back-link">← 홈으로 돌아가기</a>
+    </div>
+</body>
+</html>

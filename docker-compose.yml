@@ -1,0 +1,13 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: capstone-flask-app
+    ports:
+      # 🌟 호스트 80 포트를 컨테이너 5000 포트로 매핑
+      - "80:5000" 
+    volumes:
+      - .:/app # WORKDIR 경로에 맞게 :/usr/src/app 에서 :/app 으로 변경하는 것이 좋습니다.
+    restart: always

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>작품 주제</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f9; }
+        .container { max-width: 800px; margin: auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        
+        /* 1. 가장 큰 제목 스타일 (작품 주제) */
+        h1 { 
+            border-bottom: 2px solid #ccc; 
+            padding-bottom: 5px; 
+            color: #333; 
+            margin-bottom: 20px;
+        }
+        
+        /* 2. 작품 주제의 제목 스타일 (스마트 캠퍼스 내비게이션) */
+        h2 { 
+            font-size: 1.5em; 
+            color: #0056b3; 
+            margin-top: 10px; 
+        }
+        
+        /* 3. 작품 주제의 내용 스타일 */
+        .subject-content { 
+            font-size: 1.1em; 
+            color: #555; 
+            margin-top: 5px; 
+            line-height: 1.5; 
+        }
+        .back-link { display: block; margin-top: 30px; color: #007bff; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>{{ info.title }}</h1>
+        
+        <h2>{{ info.header }}</h2>
+        
+        <p class="subject-content">{{ info.content }}</p>
+
+        <a href="/" class="back-link">← 홈으로 돌아가기</a>
+    </div>
+</body>
+</html>

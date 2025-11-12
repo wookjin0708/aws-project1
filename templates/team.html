@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>팀 구성 및 역할</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f9; }
+        .container { max-width: 800px; margin: auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+        h1 { color: #0056b3; border-bottom: 2px solid #ccc; padding-bottom: 5px; margin-bottom: 15px; }
+        h2 { color: #333; font-size: 1.5em; margin-top: 20px; }
+        .team-list { list-style: none; padding: 0; }
+        .team-list li { 
+            border: 1px solid #ddd; 
+            padding: 10px; 
+            margin-bottom: 10px; 
+            border-radius: 4px;
+            background-color: #f9f9f9;
+        }
+        .back-link { display: block; margin-top: 30px; color: #007bff; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>팀 구성 및 역할</h1>
+        
+        <h2>{{ info.header }}</h2>
+        
+        {% if info.members %}
+            <ul class="team-list">
+                {% for member in info.members %}
+                    <li>
+                        <strong>이름:</strong> {{ member.name }}<br>
+                        <strong>역할:</strong> {{ member.role }}
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>팀 구성 정보가 없습니다.</p>
+        {% endif %}
+
+        <a href="/" class="back-link">← 홈으로 돌아가기</a>
+    </div>
+</body>
+</html>
