@@ -20,6 +20,6 @@ RUN pip install --upgrade pip && \
 # 4. 애플리케이션 코드 복사
 COPY . .
 
-EXPOSE 5000 
+EXPOSE 80 
 
 CMD ["python", "app.py"]
